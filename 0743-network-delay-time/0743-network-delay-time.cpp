@@ -1,52 +1,49 @@
 class Solution {
 public:
     int networkDelayTime(vector<vector<int>>& times, int n, int k) {
-        
-        unordered_map<int, vector<pair<int, int>>> adj;
-        for(auto &vec : times) {
-            
-            int u = vec[0];
-            int v = vec[1];
-            int w = vec[2];
-            
-            adj[u].push_back({v, w});
-            
+
+        unordered_map<int , vector<pair<int,int>>> adj;
+        for(auto vec : times){
+
+            int u=vec[0];
+            int v=vec[1];
+            int w=vec[2];
+
+            adj[u].push_back({v,w});
         }
-        
-        priority_queue<pair<int, int>, vector<pair<int, int>>, greater<pair<int, int>>> pq;
 
-	vector<int> result(n+1, INT_MAX);
+        priority_queue<pair<int,int> , vector<pair<int,int>> , greater<pair<int,int>>> pq;
 
-	result[k] = 0;
-	pq.push({0, k});
+        vector<int> min_dist(n+1,INT_MAX);
+        min_dist[k]=0;
 
-	while(!pq.empty()) {
+        pq.push({0,k});
 
-	    int d  = pq.top().first;
-	    int node = pq.top().second;
-	    pq.pop();
+        while(!pq.empty()){
+            int dist=pq.top().first;
+            int node=pq.top().second;
 
-	    for(auto &vec : adj[node]) {
+            pq.pop();
 
-		int adjNode = vec.first;
-		int dist    = vec.second;
+            if(dist > min_dist[node]) continue;
 
-		if(d + dist < result[adjNode]) {
+            for(auto v : adj[node]){
+                int new_node=v.first;
+                int wt=v.second;
+                
+                if(dist + wt < min_dist[new_node] ){
+                    min_dist[new_node] = dist + wt;
+                    pq.push({dist + wt,new_node});
+                }
+            }
+        }
 
-		    result[adjNode] = d + dist;
-		    pq.push({d+dist, adjNode});
+        int ans=INT_MIN;
 
-		}
+        for(int i=1;i<=n;i++){
+            ans = max(ans,min_dist[i]);
+        }
 
-	    }
-
-	}
-        
-        int ans = INT_MIN;
-        
-        for(int i = 1; i <= n; i++)
-            ans = max(ans, result[i]);
-        
-	return ans == INT_MAX ? -1 : ans;
+        return ans == INT_MAX ? -1 : ans;
     }
 };
