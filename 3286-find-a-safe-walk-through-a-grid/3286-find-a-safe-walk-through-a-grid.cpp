@@ -1,6 +1,6 @@
 class Solution {
 public:
-    bool findSafeWalk(vector<vector<int>>& grid, int health) {
+    bool findSafeWalk(vector<vector<int>>& grid, int health){
         int n = grid.size();
         int m = grid[0].size();
 
@@ -99,7 +99,7 @@ public:
         if(health - dist[n-1][m-1] > 0){
             return true;
         }
-        
+
         return false;
     }
 };
