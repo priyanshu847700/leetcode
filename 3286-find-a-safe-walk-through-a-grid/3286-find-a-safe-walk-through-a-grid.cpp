@@ -96,6 +96,10 @@ public:
             }
         }
 
-        return dist[n-1][m-1] < health;
+        if(health - dist[n-1][m-1] > 0){
+            return true;
+        }
+        
+        return false;
     }
 };
