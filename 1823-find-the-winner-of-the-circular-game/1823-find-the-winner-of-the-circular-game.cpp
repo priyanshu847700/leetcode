@@ -1,28 +1,19 @@
 class Solution {
 public:
+    int find_winneridx(int n, int k){
+        if(n==1){
+            return 0;
+        }
+
+        int idx = find_winneridx(n-1,k);
+        idx = (idx + k) % n;
+
+        return idx;
+    }
     int findTheWinner(int n, int k) {
-        queue<int> q;
 
-        for(int i=1;i<=n;i++){
-            q.push(i);
-        }
+        int winner_idx= find_winneridx(n,k);
 
-        int count = 0;
-
-        while(q.size()>1){
-            count++;
-
-            if(count == k){
-                q.pop();
-                count=0;
-            }
-
-            else{
-                int top=q.front();
-                q.pop();
-                q.push(top);
-            }
-        }
-        return q.front();
+        return winner_idx+1;
     }
 };
