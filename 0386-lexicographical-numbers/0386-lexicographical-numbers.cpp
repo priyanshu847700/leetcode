@@ -1,28 +1,29 @@
 class Solution {
 public:
-
-    void solve(int curr, int n, vector<int>& result) {
-        if(curr > n)
+    void solve(int i,int n,vector<int> &res){
+        if(i>n){
             return;
-        
-        result.push_back(curr);
+        }
 
-        for(int nextDigit = 0; nextDigit <= 9; nextDigit++) {
-            int nextnum = curr*10 + nextDigit;
-            
-            if(nextnum > n)
+        res.push_back(i);
+
+        for(int append=0;append<=9;append++){
+            int new_num = (i*10) + append;
+
+            if(new_num > n){
                 return;
-            
-            solve(nextnum, n, result);
+            }
+            solve(new_num,n,res);
         }
     }
 
     vector<int> lexicalOrder(int n) {
-        vector<int> result;
-        
-        for(int num = 1; num <= 9; num++)
-            solve(num, n, result);
-        
-        return result;
+        vector<int> res;
+
+        for(int i=1;i<=9;i++){
+            solve(i,n,res);
+        }
+
+        return res;
     }
 };
