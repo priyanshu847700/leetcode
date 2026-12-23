@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0779-k-th-symbol-in-grammar](https://github.com/priyanshu847700/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/priyanshu847700/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/priyanshu847700/leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+| [3307-find-the-k-th-character-in-string-game-ii](https://github.com/priyanshu847700/leetcode/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/priyanshu847700/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Two Pointers
 |  |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/priyanshu847700/leetcode/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/priyanshu847700/leetcode/tree/master/2409-count-days-spent-together) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/priyanshu847700/leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+| [3307-find-the-k-th-character-in-string-game-ii](https://github.com/priyanshu847700/leetcode/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3360-stone-removal-game](https://github.com/priyanshu847700/leetcode/tree/master/3360-stone-removal-game) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/priyanshu847700/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/priyanshu847700/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -608,6 +610,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/priyanshu847700/leetcode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/priyanshu847700/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/priyanshu847700/leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+| [3307-find-the-k-th-character-in-string-game-ii](https://github.com/priyanshu847700/leetcode/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/priyanshu847700/leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Simulation
 |  |
