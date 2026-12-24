@@ -1,27 +1,22 @@
 class Solution {
 public:
     char findKthBit(int n, int k) {
-        
-        string s="0";
-
-        for(int i=1;i<n;i++){
-
-            string prev=s;
-            string append="";
-            reverse(prev.begin(),prev.end());
-
-            for(int j=0;j<prev.size();j++){
-                if(prev[j] == '1'){
-                    append+='0';
-                }
-                else{
-                    append+='1';
-                }
-            }
-            s+='1';
-            s+=append;
+        if(k == 1){
+            return '0';
         }
 
-        return s[k-1];
+        int len = (1 << n)-1;
+        int mid=ceil(len/2.0);
+
+        if(k == mid){
+            return '1';
+        }
+        if(k < mid){
+            return findKthBit(n-1,k);
+        }
+        else{
+            char ch = findKthBit(n-1,len-(k-1));
+            return ch == '0' ? '1' : '0'; 
+        }
     }
 };
