@@ -1,25 +1,19 @@
-
 class Solution {
 public:
-    vector<int> dp =vector<int>(46,-1);
-    
     int climbStairs(int n) {
+        vector<int> dp(46,-1);
+        dp[0]=0;
+        dp[1]=1;
+        dp[2]=2;
 
-        if(n<0){
-            return 0;
+        if(n==0 || n==1 || n==2){
+            return n;
         }
 
-        if(dp[n] != -1){
-            return dp[n];
+        for(int i=3;i<=n;i++){
+            dp[i]=dp[i-1]+dp[i-2];
         }
+        return dp[n];
 
-        if(n==0){
-            return 1;
-        }
-
-        int one_step = climbStairs(n-1);
-        int two_step = climbStairs(n-2);
-
-        return dp[n] = one_step + two_step;
     }
 };
