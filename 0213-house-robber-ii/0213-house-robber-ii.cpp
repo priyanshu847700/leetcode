@@ -2,7 +2,7 @@ class Solution {
 public:
     int dp[101];
     int solve(int idx,vector<int>& nums,int n){
-        if(idx >= n){
+        if(idx > n){
             return 0;
         }
         if(dp[idx] != -1){
@@ -25,10 +25,10 @@ public:
         int idx=0;
         memset(dp,-1,sizeof(dp));
 
-        int steal = solve(idx,nums,n-1);
+        int steal = solve(idx,nums,n-2);
 
         memset(dp,-1,sizeof(dp));
-        int skip = solve(idx+1,nums,n);
+        int skip = solve(idx+1,nums,n-1);
 
         return max(steal,skip);
     }
