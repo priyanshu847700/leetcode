@@ -1,23 +1,22 @@
 class Solution {
 public:
-    int dp[401];
-    int solve(int idx,vector<int>& nums){
-        if(idx >= nums.size()){
-            return 0;
-        }
-        if(dp[idx] != -1){
-            return dp[idx];
-        }
-
-        int steal = nums[idx] + solve(idx+2,nums);
-        int skip = solve(idx+1,nums);
-
-        return dp[idx]=max(steal,skip);
-        
-    }
     int rob(vector<int>& nums) {
-        memset(dp,-1,sizeof(dp));
-        int idx=0; 
-        return solve(idx,nums);
+        int n=nums.size();
+
+        if(n == 1){
+            return nums[0];
+        }
+
+        vector<int> dp(401,-1);
+        dp[0]=0;
+        dp[1]=nums[0];
+
+        for(int i=2;i<=n;i++){
+            int include = nums[i-1]+dp[i-2];
+            int skip = dp[i-1];
+
+            dp[i] = max(include,skip);
+        }
+        return dp[n];
     }
 };
