@@ -1,35 +1,30 @@
 class Solution {
 public:
-    int dp[101];
-    int solve(int idx,vector<int>& nums,int n){
-        if(idx > n){
-            return 0;
-        }
-        if(dp[idx] != -1){
-            return dp[idx];
-        }
-
-        int steal = nums[idx] + solve(idx+2,nums,n);
-        int skip = solve(idx+1,nums,n);
-
-        return dp[idx]=max(steal,skip);
+    int rob(vector<int>& nums) {
+        int n = nums.size();
+        if(n == 1)
+            return nums[0];
         
-    }
-    int rob(vector<int>& nums){
-        int n=nums.size();
-
-        if( n == 1 ){
-            return nums[0]; 
+        vector<int> dp(n+1, 0);
+        
+        
+        //Case-1 (Take from 1st House - Hence skip the last house)
+        dp[0] = 0;
+        for(int i = 1; i<=n-1; i++) {
+            dp[i] = max(dp[i-1] , nums[i-1]+ ((i-2 >= 0) ? dp[i-2] : 0 ));
         }
+        int result1 = dp[n-1];
+        dp.clear();
 
-        int idx=0;
-        memset(dp,-1,sizeof(dp));
-
-        int steal = solve(idx,nums,n-2);
-
-        memset(dp,-1,sizeof(dp));
-        int skip = solve(idx+1,nums,n-1);
-
-        return max(steal,skip);
+        //Case-2 (Take from 2nd House - Hence take the last house)
+        dp[0] = 0;
+        dp[1] = 0;
+        for(int i = 2; i<=n; i++) {
+            dp[i] = max(dp[i-1] , nums[i-1]+ ((i-2 >= 0) ? dp[i-2] : 0 ));
+        }
+        int result2 = dp[n];
+        
+        return max(result1, result2);
+        
     }
 };
