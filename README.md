@@ -375,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/priyanshu847700/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2235-add-two-integers](https://github.com/priyanshu847700/leetcode/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/priyanshu847700/leetcode/tree/master/2409-count-days-spent-together) |
+| [2698-find-the-punishment-number-of-an-integer](https://github.com/priyanshu847700/leetcode/tree/master/2698-find-the-punishment-number-of-an-integer) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/priyanshu847700/leetcode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/priyanshu847700/leetcode/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3360-stone-removal-game](https://github.com/priyanshu847700/leetcode/tree/master/3360-stone-removal-game) |
@@ -582,6 +583,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/priyanshu847700/leetcode/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/priyanshu847700/leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/priyanshu847700/leetcode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
+| [2698-find-the-punishment-number-of-an-integer](https://github.com/priyanshu847700/leetcode/tree/master/2698-find-the-punishment-number-of-an-integer) |
 ## Binary Search Tree
 |  |
 | ------- |
